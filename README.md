@@ -1,2 +1,23 @@
-# DSA-Assignment
-This repository contains Data Structures and Algorithms (DSA) programs implemented in C. It includes basic programs and important concepts such as arrays, stacks, queues, linked lists, searching, and sorting. Created for learning and practicing DSA concepts.
+DSA Assignment 1
+
+About
+
+This repository contains my Data Structures and Algorithms (DSA) assignment programs.
+
+Subject Details
+
+- Subject: Data Structures and Algorithms
+- Assignment: Assignment 1
+- Branch: Computer Science and Engineering
+
+Contents
+
+- "Array_Programs_Assignment.pdf" – Contains the array programming assignment questions.
+
+Programming Language
+
+Java (update this if your assignment uses another language).
+
+Author
+
+Tejashreemp
